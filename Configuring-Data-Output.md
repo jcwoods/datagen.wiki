@@ -1,0 +1,3 @@
+This is not (currently) a trivial task.  The entity is defined as a set of nested objects in the main function (datagen.py module).
+
+This will become easier in the very near future...

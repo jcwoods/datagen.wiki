@@ -11,6 +11,8 @@ While the data is not REAL, it does resemble data which would be used in a produ
 * National ID numbers (eg, social security numbers in the US) are generated randomly.  Like phone numbers, known invalid ranges are avoided.
 * Account (trade) data can be simulated by intelligently creating random values.  To some extent BIN (bank identification numbers) and the Luhn check digits are valid.
 
+This data may be serialized into either a CSV or JSON format.  Either format may be readily consumed by commercial or OSS ETL tools, such as Pentaho, for additional refinement.
+
 Creating world relationships (husband/wife, roommate, etc) in the data is an item scheduled for development.  Likewise, the ability to introduce real-world errors (spelling errors such as transpositions, missed characters, suppression of some part of the entity to simulate unreported data, etc) should be available soon.
 
 Additional sources of data, and especially foreign (non-US) sources, are welcome provided that they are available in the public domain.
